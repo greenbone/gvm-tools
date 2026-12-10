@@ -1334,16 +1334,16 @@ wheels = [
 
 [[package]]
 name = "python-gvm"
-version = "27.10.1"
+version = "27.11.0"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
     { name = "httpx", extra = ["http2"] },
     { name = "lxml" },
     { name = "paramiko" },
 ]
-sdist = { url = "https://files.pythonhosted.org/packages/0f/33/b75489c3383154f0e04ac6b0eee17887d9592dfdc7cdc71a749bc9ad9b72/python_gvm-27.10.1.tar.gz", hash = "sha256:da719436fb92fe35ad45e8ad3a09a45ea2a10288a1d42bf837066c72ce89d776", size = 436849, upload-time = "2026-10-14T10:43:07.557Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/e9/2b/3a668c71ff465c922fb2163d042c926aae494fd24936fa741af2be50bc07/python_gvm-27.11.0.tar.gz", hash = "sha256:a4c4f2e2169fad6ec405d6a052125379e60870fb35f8750f6e89e992d8f6eee9", size = 438028, upload-time = "2026-12-04T08:05:11.127Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/17/41/9e3facb157bfed956c244c4212f63d70447b7f532a721ed0583f5dd8a67a/python_gvm-27.10.1-py3-none-any.whl", hash = "sha256:eddd93c42ba02a817dff2d06e6bb4a654caf9c5f7f80de563b5c5ab6d5c317ab", size = 194224, upload-time = "2026-10-14T10:43:06.202Z" },
+    { url = "https://files.pythonhosted.org/packages/11/48/78e601c1f39f446a7c6b5c27d058fc242aebf6ea8506716e5cf39c06ea2f/python_gvm-27.11.0-py3-none-any.whl", hash = "sha256:ffa33342202402e776c379e5051856d32d11fc5df21fa3206477fde8905d0052", size = 200493, upload-time = "2026-12-04T08:05:09.827Z" },
 ]
 
 [[package]]
