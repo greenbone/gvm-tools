@@ -479,7 +479,7 @@ class CreateParserFunctionTestCase(unittest.TestCase):
 
         self.assertIsInstance(parser, CliParser)
         self.assertEqual(parser._logfilename, logfilename)
-        self.assertEqual(parser._bootstrap_parser.description, description)
+        self.assertEqual(parser._parser.description, description)
 
 
 class CreateConnectionTestCase(unittest.TestCase):
