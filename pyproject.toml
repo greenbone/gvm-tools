@@ -44,7 +44,7 @@ dev = [
     # Retain the existing lint and documentation tooling pending a separate upgrade.
     "sphinx==9.0.4",
     "docutils==0.21.2",
-    "ruff==0.17.6",
+    "ruff==0.17.8",
     "coverage>=7.2",
     "rope>=1.9.0",
     "furo>=2023.3.27",
